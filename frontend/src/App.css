@@ -1,0 +1,604 @@
+/* ==============================
+   GLOBAL STYLES
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", sans-serif;
+  background: #fffdf8;
+  color: #263b30;
+}
+
+.app {
+  width: 100%;
+  overflow: hidden;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+}
+
+/* ==============================
+   NAVIGATION BAR
+================================ */
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 4%;
+  background: #fffdf8;
+  width: 100%;
+}
+
+/* Logo */
+
+.logo {
+  font-size: 26px;
+  font-weight: 800;
+  color: #315c43;
+  white-space: nowrap;
+  flex-shrink: 0;
+  cursor: pointer;
+}
+
+.logo span {
+  color: #d39b72;
+}
+
+/* Navigation Links */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #435548;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: 9px 5px;
+}
+
+.nav-links a:hover {
+  color: #789b75;
+}
+
+/* Navigation Buttons */
+
+.nav-links button {
+  white-space: nowrap;
+  padding: 9px 13px;
+  font-size: 13px;
+  border-radius: 22px;
+}
+
+/* Login and Logout Section */
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  min-width: 0;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #435548;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: 9px 8px;
+}
+
+.nav-links button {
+  white-space: nowrap;
+  padding: 9px 12px;
+  font-size: 13px;
+  border-radius: 22px;
+}
+/* Login and Signup Buttons */
+
+.login-btn,
+.signup-btn {
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+.login-btn {
+  background: transparent;
+  border: 1px solid #52765b;
+  color: #315c43;
+}
+
+.signup-btn {
+  background: #315c43;
+  color: white;
+  border: none;
+}
+
+.signup-btn:hover {
+  background: #527b5c;
+}
+
+/* ==============================
+   HERO SECTION
+================================ */
+
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 500px;
+  padding: 65px 10%;
+  background: #edf3e9;
+}
+
+.hero-content {
+  max-width: 520px;
+}
+
+.eyebrow {
+  color: #789b75;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 5vw, 58px);
+  line-height: 1.15;
+  color: #284a35;
+  margin-bottom: 22px;
+}
+
+.hero-content > p:not(.eyebrow) {
+  color: #68776b;
+  font-size: 16px;
+  line-height: 1.8;
+  margin-bottom: 28px;
+}
+
+.shop-btn {
+  background: #315c43;
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 15px 30px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+.shop-btn:hover,
+.signup-btn:hover {
+  background: #527b5c;
+}
+
+/* ==============================
+   HERO DECORATION
+================================ */
+
+.hero-image {
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: #dce8d6;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-circle {
+  width: 265px;
+  height: 265px;
+  border-radius: 50%;
+  background: #c3d5b9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 12px solid #f8f7ef;
+}
+
+.hero-circle span {
+  font-family: Georgia, serif;
+  font-size: 27px;
+  font-style: italic;
+  color: #315c43;
+}
+
+/* ==============================
+   FEATURES
+================================ */
+
+.features {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  padding: 28px 7%;
+  background: #fff;
+  color: #49634e;
+  font-weight: 600;
+  text-align: center;
+}
+
+/* ==============================
+   PRODUCTS
+================================ */
+
+.products {
+  padding: 75px 8%;
+  text-align: center;
+}
+
+.products h2 {
+  font-family: Georgia, serif;
+  font-size: 36px;
+  color: #284a35;
+  margin-bottom: 45px;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.product-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 5px 25px rgba(48, 75, 52, 0.08);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+}
+
+.product-placeholder {
+  height: 180px;
+  background: #edf3e9;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 65px;
+  margin-bottom: 20px;
+}
+
+.product-card h3 {
+  color: #315c43;
+  margin-bottom: 10px;
+}
+
+.product-card p {
+  color: #7a887c;
+  margin-bottom: 15px;
+}
+
+.product-card strong {
+  color: #b27b54;
+}
+
+/* ==============================
+   FOOTER
+================================ */
+
+footer {
+  background: #284a35;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  line-height: 2;
+}
+
+footer h2 {
+  font-family: Georgia, serif;
+  font-size: 28px;
+}
+
+/* ==============================
+   LOGIN AND REGISTRATION
+================================ */
+
+.auth-section {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #edf3e9, #fffdf8);
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 450px;
+  background: #ffffff;
+  padding: 42px;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(48, 75, 52, 0.12);
+  text-align: center;
+}
+
+.auth-card h2 {
+  font-family: Georgia, serif;
+  color: #284a35;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.auth-description {
+  color: #7a887c;
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #dce5d8;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+  background: #fffdf8;
+}
+
+.auth-card input:focus {
+  border-color: #527b5c;
+  box-shadow: 0 0 0 3px rgba(82, 123, 92, 0.1);
+}
+
+.auth-submit {
+  padding: 15px;
+  background: #315c43;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 8px;
+  transition: 0.3s;
+}
+
+.auth-submit:hover {
+  background: #527b5c;
+}
+
+.auth-message {
+  margin-top: 18px;
+  color: #315c43;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.auth-switch {
+  margin-top: 25px;
+  color: #68776b;
+  font-size: 14px;
+}
+
+.auth-switch button {
+  background: none;
+  border: none;
+  color: #315c43;
+  font-weight: 700;
+  margin-left: 6px;
+  font-size: 14px;
+}
+
+.back-home {
+  margin-top: 22px;
+  background: transparent;
+  border: none;
+  color: #789b75;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+/* ==============================
+   ABOUT SECTION
+================================ */
+
+.about-section {
+  padding: 65px 20px;
+  text-align: center;
+  background: #edf3e9;
+}
+
+.about-section h2 {
+  font-family: Georgia, serif;
+  font-size: 32px;
+  color: #284a35;
+  margin-bottom: 15px;
+}
+
+.about-section p {
+  color: #68776b;
+  line-height: 1.7;
+}
+
+/* ==============================
+   SUCCESS NOTIFICATION
+================================ */
+
+.success-notification {
+  background: #e4f3e5;
+  color: #245c32;
+  border: 1px solid #b9dbbd;
+  padding: 14px 20px;
+  margin: 15px auto;
+  width: 90%;
+  max-width: 600px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+
+.success-notification button {
+  border: none;
+  background: transparent;
+  color: #245c32;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ==============================
+   RESPONSIVE DESIGN
+================================ */
+
+/* Tablets and smaller laptops */
+
+@media (max-width: 1100px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .nav-links {
+    order: 3;
+    flex-basis: 100%;
+    justify-content: center;
+  }
+
+  .nav-actions {
+    margin-left: auto;
+  }
+}
+
+/* Tablets */
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 20px 5%;
+  }
+
+  .nav-links {
+    order: 3;
+    width: 100%;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+    padding: 55px 7%;
+  }
+
+  .hero-image {
+    width: 260px;
+    height: 260px;
+  }
+
+  .hero-circle {
+    width: 205px;
+    height: 205px;
+  }
+
+  .hero-circle span {
+    font-size: 22px;
+  }
+
+  .features {
+    flex-direction: column;
+  }
+
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .products h2 {
+    font-size: 29px;
+  }
+}
+
+/* Mobile devices */
+
+@media (max-width: 600px) {
+  .navbar {
+    padding: 16px 4%;
+    gap: 14px;
+  }
+
+  .logo {
+    font-size: 24px;
+  }
+
+  .nav-links {
+    gap: 8px;
+  }
+
+  .nav-links button {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
+  .nav-actions {
+    margin-left: 0;
+  }
+
+  .auth-card {
+    padding: 28px 20px;
+  }
+
+  .auth-card h2 {
+    font-size: 27px;
+  }
+
+  .about-section h2 {
+    font-size: 27px;
+  }
+}
+
+/* Extra small mobile screens */
+
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 28px 20px;
+  }
+
+  .auth-card h2 {
+    font-size: 27px;
+  }
+
+  .nav-actions {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}

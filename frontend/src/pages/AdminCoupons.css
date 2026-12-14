@@ -1,0 +1,158 @@
+.admin-coupons-page {
+  min-height: 100vh;
+  padding: 40px 5%;
+  background: #f8faf6;
+}
+
+.admin-coupons-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.admin-coupons-header h1 {
+  color: #345b45;
+  font-size: 32px;
+}
+
+.admin-coupons-header p {
+  color: #777;
+}
+
+.coupon-form-card,
+.coupon-list-card {
+  background: #fff;
+  padding: 28px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.coupon-form-card h2,
+.coupon-list-card h2 {
+  color: #345b45;
+  margin-bottom: 25px;
+}
+
+.coupon-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.coupon-form-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.coupon-form-grid label {
+  color: #444;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.coupon-form-grid input,
+.coupon-form-grid select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d9e2d9;
+  border-radius: 7px;
+  outline: none;
+  font-size: 14px;
+}
+
+.coupon-form-grid input:focus,
+.coupon-form-grid select:focus {
+  border-color: #345b45;
+}
+
+.create-coupon-btn {
+  margin-top: 25px;
+  padding: 13px 25px;
+  background: #345b45;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.create-coupon-btn:hover {
+  background: #244432;
+}
+
+.coupon-admin-message {
+  background: #e8f3e9;
+  color: #345b45;
+  padding: 13px 18px;
+  border-radius: 7px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.coupon-admin-message button {
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 20px;
+  color: #345b45;
+}
+
+.coupon-table-wrapper {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.coupon-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.coupon-table th,
+.coupon-table td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: left;
+  font-size: 14px;
+}
+
+.coupon-table th {
+  background: #edf4ed;
+  color: #345b45;
+}
+
+.coupon-active {
+  color: #23834a;
+  font-weight: 600;
+}
+
+.coupon-inactive {
+  color: #c0392b;
+  font-weight: 600;
+}
+
+.coupon-status-btn {
+  background: #345b45;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.coupon-status-btn:hover {
+  background: #244432;
+}
+
+@media (max-width: 650px) {
+  .coupon-form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .coupon-form-card,
+  .coupon-list-card {
+    padding: 18px;
+  }
+}
